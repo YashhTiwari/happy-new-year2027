@@ -1,0 +1,4 @@
+[build]
+  # Install explicitly: some builds (such as agent previews) start without node_modules.
+  command = "npm ci && npm run build"
+  publish = "dist"
